@@ -1,6 +1,6 @@
 # S2Vision
 
-Оверлей для Standoff 2. Без рута. ESP + плавный аимбот в тело.
+Оверлей для Standoff 2. Без рута. ESP + плавный аимбот в тело .
 
 ## Как это работает
 - Экран читается через MediaProjection (VirtualDisplay + ImageReader)
